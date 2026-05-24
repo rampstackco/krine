@@ -2,7 +2,7 @@
 
 **An AI product manager that knows where to stop.** Built by [RampStack](https://rampstack.co).
 
-Krine is an AI product manager. It does the convergent product work, research, specs, roadmaps, and experiment analysis, on its own, and stops at the decisions that need human judgment, surfacing them as clear choices rather than making them. It is built on RampStack's open bimodal framework.
+Krine is an AI product manager built by RampStack. It does the convergent product work, research, specs, roadmaps, and experiment analysis, on its own, and stops at the decisions that need human judgment, surfacing them as clear choices rather than making them. It is built on RampStack's open bimodal framework.
 
 The operated product lives at [rampstack.co/krine](https://rampstack.co/krine). This repository documents the framework Krine runs on and shows worked examples of how it behaves.
 
