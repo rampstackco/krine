@@ -67,6 +67,13 @@ Every example pairs a successful run with the case where the workflow declines, 
 
 ---
 
+## Artifacts and schemas
+
+- [`examples/`](examples/) also holds a real persisted run: the [stop package](examples/krine-engine-app-roadmapping-demo-krine-self-roadmap-2026-06-12T20-34-42-747Z.stop-package.md) from the engine roadmapping its own backlog, captured verbatim. The plan, the self-audit flags, and the stop are the engine's own.
+- [`schemas/`](schemas/) holds the structure of the public stop package as annotated types, for building against the engine's outputs. The types carry only what the published artifact already shows.
+
+---
+
 ## About
 
 Krine is built by [RampStack](https://rampstack.co), which also maintains the public [claude-skills](https://github.com/rampstackco/claude-skills) catalog. The thinking behind Krine is published openly in the [bimodal product manager whitepaper](https://rampstack.co/whitepaper).
