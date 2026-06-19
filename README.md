@@ -55,22 +55,31 @@ What you will not find here: the operated engine's internals. The framework is o
 
 ---
 
-## Worked examples
+## Getting started
 
-Each example is a template you can read and adapt: the prompt, what comes back, and the honest stop.
-
-- [Feature definition](examples/feature-definition.md)
-- [Conversion testing](examples/conversion-testing.md)
-- [Roadmap planning](examples/roadmap-planning.md)
-
-Every example pairs a successful run with the case where the workflow declines, because the decline is the part that is hard to find anywhere else.
+1. Read the framework above: the convergent and divergent split, and the stops that hand each decision back. The full version is in the [whitepaper](https://rampstack.co/whitepaper).
+2. Pick the worked example that matches your task from [`examples/`](examples/). Each one is a copyable prompt with what comes back and where it stops.
+3. Copy the prompt and run it, either against the operated product at [rampstack.co/krine](https://rampstack.co/krine) or against the [claude-skills](https://github.com/rampstackco/claude-skills) catalog in your own Claude session.
+4. Read what comes back and act on the honest stop: the decision Krine surfaces is yours to make.
 
 ---
 
-## Artifacts and schemas
+## Quick examples
 
-- [`examples/`](examples/) also holds a real persisted run: the [stop package](examples/krine-engine-app-roadmapping-demo-krine-self-roadmap-2026-06-12T20-34-42-747Z.stop-package.md) from the engine roadmapping its own backlog, captured verbatim. The plan, the self-audit flags, and the stop are the engine's own.
-- [`schemas/`](schemas/) holds the structure of the public stop package as annotated types, for building against the engine's outputs. The types carry only what the published artifact already shows.
+A curated entry point into [`examples/`](examples/). Open the one that matches your task first.
+
+- [Feature definition](examples/feature-definition.md) - turn a decided feature into a complete spec, and see where it stops for the inputs, the effort estimate, and the priority call that are yours.
+- [Conversion testing](examples/conversion-testing.md) - ranked, evidence-grounded test ideas from a funnel, including the decline when the data is too thin to test.
+- [Roadmap planning](examples/roadmap-planning.md) - a sequenced quarter plan with a Not-now list, stopping at the strategy and the commit.
+- [Self-roadmap stop package](examples/krine-engine-app-roadmapping-demo-krine-self-roadmap-2026-06-12T20-34-42-747Z.stop-package.md) - a real persisted run, captured verbatim: the engine roadmapping its own backlog, with the plan, the self-audit flags, and the stop the engine produced.
+
+Krine is one of three engines RampStack runs against the same catalog: Krine decides, [Tholo](https://github.com/rampstackco/tholo) builds, [Basano](https://github.com/rampstackco/basano) proves.
+
+---
+
+## Using the outputs
+
+Building against a Krine run? The stop package shape is documented in [`schemas/stop-package.ts`](schemas/stop-package.ts) as annotated types, carrying only what the published artifact already shows.
 
 ---
 
